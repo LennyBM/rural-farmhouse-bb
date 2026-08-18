@@ -1,11 +1,11 @@
-import type { SiteConfig, NavLink } from './types';
+import type { SiteConfig, NavLink } from './types.ts';
 
 export const site: SiteConfig = {
   "slug": "rural-farmhouse-bb",
   "name": "Rural Farmhouse B&B",
   "shortName": "Rural Farmhouse B&B",
   "tagline": "A peaceful farmhouse B&B in 20 acres near Bude, with sea views and home-cooked, healthy food",
-  "intro": "Breakfast is an add-on (not automatically included in the room rate) and is prepared fresh on site by Julie, a nutritional therapist and cookery tutor. Optional freshly cooked evening meals, suppers a",
+  "intro": "Breakfast is an add-on (not automatically included in the room rate) and is prepared fresh on site by Julie, a nutritional therapist and cookery tutor.",
   "type": "Guest House",
   "established": "",
   "siteUrl": "https://rural-farmhouse-bb.vercel.app",
@@ -120,7 +120,7 @@ export const site: SiteConfig = {
         "name": "Double Room with Sea View",
         "desc": "Double room with sea view",
         "price": "confirm rate",
-        "image": "img-04.jpg"
+        "image": "img-00.jpg"
       }
     ]
   },
@@ -187,13 +187,9 @@ export const site: SiteConfig = {
     "img-01.jpg",
     "img-02.jpg",
     "img-03.jpg",
-    "img-04.jpg",
-    "img-05.jpg",
-    "img-06.jpg",
     "img-07.jpg",
     "img-08.jpg",
     "img-09.jpg",
-    "img-10.jpg",
     "img-11.jpg",
     "img-12.jpg",
     "img-13.jpg",
@@ -202,16 +198,33 @@ export const site: SiteConfig = {
     "img-16.jpg",
     "img-17.jpg"
   ],
-  "hero": "img-00.jpg",
+  "hero": "img-11.jpg",
   "featured": [
     "img-01.jpg",
     "img-02.jpg",
     "img-03.jpg",
-    "img-04.jpg",
-    "img-05.jpg",
-    "img-06.jpg"
+    "img-00.jpg",
+    "img-07.jpg",
+    "img-08.jpg"
   ],
   "videoUrls": [],
+  "focal": {
+    "img-00.jpg": "40% 45%",
+    "img-01.jpg": "45% 25%",
+    "img-03.jpg": "45% 40%",
+    "img-07.jpg": "50% 65%",
+    "img-09.jpg": "60% 40%",
+    "img-11.jpg": "55% 45%",
+    "img-12.jpg": "50% 45%",
+    "img-14.jpg": "50% 45%",
+    "img-15.jpg": "50% 45%",
+    "img-17.jpg": "50% 65%"
+  },
+  "design": {
+    "display": "inn",
+    "hero": "anchor",
+    "order": "locals-led"
+  },
   "theme": {
     "mode": "light",
     "primary": "#5A6B4A",
